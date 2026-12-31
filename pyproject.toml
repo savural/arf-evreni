@@ -1,0 +1,22 @@
+[project]
+name = "arfnet"
+version = "0.1.0"
+description = "Arf ağı: düğüm çaprazlama çiftlerini sayıp tek/çift okuyan küçük model"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "jax>=0.4.30", "database_knotinfo>=2026.12.16"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

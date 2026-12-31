@@ -1,0 +1,22 @@
+{
+  "deney": "faz1_ongoru2_kucuk",
+  "zaman": "2026-12-31T10:37:12+0000",
+  "python": "3.13.18",
+  "egitim_ornegi": 2000,
+  "sonuc": {
+    "deepsets": {
+      "egitim": 0.5615,
+      "sinama": 0.5175
+    },
+    "histogram": {
+      "egitim": 0.748,
+      "sinama": 0.504
+    },
+    "dikkat": {
+      "egitim": 0.684,
+      "sinama": 0.524
+    }
+  },
+  "en_yuksek": 0.524,
+  "karar": "dogrulandi"
+}

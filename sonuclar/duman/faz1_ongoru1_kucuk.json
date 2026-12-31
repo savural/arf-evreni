@@ -1,0 +1,15 @@
+{
+  "deney": "faz1_ongoru1_kucuk",
+  "zaman": "2026-12-31T10:39:01+0000",
+  "python": "3.13.18",
+  "sonuc": {
+    "35": {
+      "dogruluklar": [
+        1.0,
+        1.0
+      ],
+      "ortanca": 1.0
+    }
+  },
+  "karar": "dogrulandi"
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Bu yazılımı kullanırsanız lütfen atıf yapın."
+title: "Arf ağı: düğümlerin Arf değişmezinin kuralını örneklerden bulan küçük bir model"
+authors:
+  - given-names: Metin
+    alias: savural
+version: 0.1.0
+date-released: 2026-12-31
+license: MIT
+keywords: [Arf invariant, knot theory, machine learning, parity, Polyak-Viro]
