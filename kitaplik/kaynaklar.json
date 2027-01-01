@@ -1,0 +1,10 @@
+[
+ {"id":"snappy","adres":"https://github.com/3-manifolds/SnapPy","raf":"veri","karar":"alındı","lisans":"GPL-2.0-or-later","yarar":"Bağımsız etiket denetimi; rastgele çizim; 3B eğriden çizim (Ham eğri)","kural":"Yalnız paket olarak çağrılır","denendi":"snappy 3.3.2 ile 508 düğüm"},
+ {"id":"sage","adres":"https://github.com/sagemath/sage","raf":"veri","karar":"gerektiğinde","lisans":"GPL (kod 2+, dağıtım 3)","yarar":"Kriptoloji: bükük fonksiyon, doğrusal olmama; düğümde Arf ve Jones","kural":"Yalnız kaynak kodu okundu, kurulup koşulmadı"},
+ {"id":"codex-kuadratik","adres":"https://github.com/cirosantilli/codex-wiki-md/blob/master/arf-invariant-of-a-quadratic-form.md","raf":"bilgi","karar":"alındı","lisans":"CC0 (kaynak depo codex-wiki; görsellerin lisansı ayrı)","yarar":"Kriptoloji ve Kuantum için tanım ve sayım","kural":"Yapay zekâ yazımı; hesapla doğrulanarak alınır"},
+ {"id":"codex-dugum","adres":"https://github.com/cirosantilli/codex-wiki-md/blob/master/arf-invariant-of-a-knot.md","raf":"bilgi","karar":"alındı","lisans":"CC0 (kaynak depo codex-wiki; görsellerin lisansı ayrı)","yarar":"Seifert yüzeyi, Seifert matrisi, determinant, Alexander, Gauss kodu, Reidemeister sayfalarına giriş","kural":"Yapay zekâ yazımı; hesapla doğrulanarak alınır"},
+ {"id":"bips-arf","adres":"https://github.com/bips-hb/arf","raf":null,"karar":"alınmadı","lisans":"GPL-3+","neden":"ARF burada Adversarial Random Forests: tablo verisi üreten bir yöntem. Arf değişmeziyle ilgisi yok"},
+ {"id":"github-knot-theory","adres":"https://github.com/topics/knot-theory","raf":null,"karar":"tarama listesi","neden":"Kaynak değil etiket sayfası; yeni aday bulmak için ara sıra bakılır"},
+ {"id":"driggs","adres":"https://github.com/ndriggs/conditional-link-generation","raf":"veri","karar":"aday","lisans":"MIT","yarar":"Örgülerden değişmez tahmin eden ağlar; literatürümüzdeki Driggs tezinin kodu","kural":"Yalnız README okundu"},
+ {"id":"knoodle","adres":"https://github.com/HenrikSchumacher/Knoodle","raf":"veri","karar":"aday","lisans":"MIT","yarar":"Ham eğri: hızlı rastgele 3B çokgen üretimi ve çizim sadeleştirme","kural":"Yalnız README okundu"}
+]
