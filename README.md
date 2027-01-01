@@ -52,6 +52,11 @@ sınama kümesine dokunmazlar.
 | 2. Arf'a özgü mü, genel mi? (Öngörü 3) | İkili kurallar hazır, üçlü kurallar yazılacak |
 | 3. Ham eğriden Arf (Öngörü 4) | Plan: [deney/FAZ3.md](deney/FAZ3.md) |
 
+## Kitaplık
+
+[kitaplik/](kitaplik/README.md): yararlandığımız ve elediğimiz kaynaklar, kısa notlar ve notlardaki
+iddiaları yeniden hesaplayan bir betik.
+
 ## Katkı
 
 Sorular, hatalar ve öneriler için bir issue açın. Bir deneyi kendi makinenizde tekrar koşup
@@ -59,7 +64,7 @@ sonucunu paylaşmanız en değerli katkıdır.
 
 ## Lisans ve atıf
 
-- Kod: MIT ([LICENSE](LICENSE)). `veri/snappy_14/` klasörü SnapPy'yi içe aktardığı için
+- Kod: MIT ([LICENSE](LICENSE)). `veri/snappy_14/` ve `kitaplik/dogrula/` SnapPy'yi içe aktardığı için
   GPL-2.0-or-later ([açıklama](veri/snappy_14/LICENSE-NOTE.md)).
 - Metin ve şekiller: CC BY 4.0 ([LICENSE-docs](LICENSE-docs)).
 - Veri: C. Livingston and A. H. Moore, *KnotInfo: Table of Knot Invariants*,
