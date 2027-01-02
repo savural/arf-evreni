@@ -57,6 +57,9 @@ sınama kümesine dokunmazlar.
 [kitaplik/](kitaplik/README.md): yararlandığımız ve elediğimiz kaynaklar, kısa notlar ve notlardaki
 iddiaları yeniden hesaplayan bir betik.
 
+[kitaplik/yayinlar/](kitaplik/yayinlar/README.md): her dünya için daha önce yapılmış çalışmaların aranabilir
+veritabanı. Yeni bir deneyden önce buraya bakın.
+
 ## Katkı
 
 Sorular, hatalar ve öneriler için bir issue açın. Bir deneyi kendi makinenizde tekrar koşup
