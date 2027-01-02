@@ -52,6 +52,12 @@ sınama kümesine dokunmazlar.
 | 2. Arf'a özgü mü, genel mi? (Öngörü 3) | İkili kurallar hazır, üçlü kurallar yazılacak |
 | 3. Ham eğriden Arf (Öngörü 4) | Plan: [deney/FAZ3.md](deney/FAZ3.md) |
 
+Ana fazların dışında, aynı soruya bakan iki deney grubu daha var. Hakem denetiminden geçmediler:
+
+- [deney/kestirme/](deney/kestirme/README.md): ağların Arf'taki küçük başarısı öğrenme mi, kestirme yol mu? Koşuldu;
+  kod, ham sonuçlar ve günlükler içinde.
+- [deney/ilk-deneyler/](deney/ilk-deneyler/README.md): önceki keşif deneyleri, çıktıları ve geri çekilen yorumlar.
+
 ## Kitaplık
 
 [kitaplik/](kitaplik/README.md): yararlandığımız ve elediğimiz kaynaklar, kısa notlar ve notlardaki
