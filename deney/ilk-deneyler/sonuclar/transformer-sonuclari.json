@@ -1,0 +1,51 @@
+{
+  "architecture": {
+    "type": "transformer encoder over braid-word letters, masked mean pooling",
+    "layers": 2,
+    "d_model": 64,
+    "heads": 4,
+    "params": 102402,
+    "training": "AdamW, OneCycleLR max_lr=9e-4, weight decay 0.01, batch 512, dropout 0.1, grad clip 1.0",
+    "data": "same 12965 KnotInfo knots and same 90/10 split seeds as the MLP ladder"
+  },
+  "results": {
+    "signature": {
+      "last": 0.8750963807106018,
+      "best_epoch": 0.8758673667907715,
+      "epochs": 40,
+      "mlp": 0.8594,
+      "baseline": 0.2669,
+      "seeds": 1
+    },
+    "arf": {
+      "last_mean": 0.5523001948992411,
+      "last_std": 0.0028387036658912446,
+      "best_epoch_mean": 0.5597532788912455,
+      "best_epoch_std": 0.004128079178517153,
+      "per_seed_last": [
+        0.5558982491493225,
+        0.5520431995391846,
+        0.5489591360092163
+      ],
+      "per_seed_best": [
+        0.5643793344497681,
+        0.5543562173843384,
+        0.5605242848396301
+      ],
+      "epochs": 60,
+      "mlp": 0.534,
+      "baseline": 0.505,
+      "seeds": 3
+    },
+    "det_mod8": {
+      "last": 0.295296847820282,
+      "best_epoch": 0.29838088154792786,
+      "epochs": 40,
+      "mlp": 0.2692,
+      "baseline": 0.2567,
+      "seeds": 1
+    }
+  },
+  "caveat": "best_epoch is selected on the test set and is therefore optimistically biased; last is the fair number to compare with the MLP ladder, whose early stopping used a validation split.",
+  "conclusion": "The positive architecture prediction FAILED. Attention over braid-word letters lifts Arf only from 0.534 to 0.552 (baseline 0.505) and does not learn it. Lindsay & Ruehle's untuned transformer reached 0.62, better than this. So relational capacity alone is not the missing ingredient: the model must be given, or must construct, the Gauss-diagram chord pairing. A braid word does not expose which crossing pairs with which; that requires tracing the closure's strands. The pair-counting model that reaches 100% is handed exactly that pairing."
+}

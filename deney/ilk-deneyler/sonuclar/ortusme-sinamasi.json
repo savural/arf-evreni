@@ -1,0 +1,11 @@
+{
+  "seed": 0,
+  "n_test": 1297,
+  "count_r2": 0.8654647469520569,
+  "acc_direct_arf": 0.505011565150347,
+  "acc_parity_via_count": 0.5119506553585197,
+  "agreement": 0.5073245952197378,
+  "agreement_if_independent": 0.5002779083930713,
+  "both_wrong": 0.24518118735543562,
+  "both_wrong_if_independent": 0.24157878123348528
+}

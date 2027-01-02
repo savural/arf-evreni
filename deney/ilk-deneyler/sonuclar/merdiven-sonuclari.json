@@ -1,0 +1,40 @@
+{
+ "n_knots": 12965,
+ "max_braid_len": 21,
+ "features": "one-hot braid word, position x generator, dim 273",
+ "model": "sklearn MLP (128,128,128), early stopping, 5 seeds, 90/10 split",
+ "results_mean_std_baseline": {
+  "signature": [
+   0.8594,
+   0.0121,
+   0.2669
+  ],
+  "log|det|": [
+   0.4004558682441711,
+   0.01692530561532899,
+   0.0
+  ],
+  "det mod 8": [
+   0.269236700077101,
+   0.010721198640412462,
+   0.25674633770239014
+  ],
+  "Arf": [
+   0.5340015420200462,
+   0.011264137158211054,
+   0.505011565150347
+  ]
+ },
+ "identity_murasugi_det_mod8": "12965/12965",
+ "identity_levine_c2_mod2": "2977/2977 (knots that list a Conway vector)",
+ "det_mod8_counts": {
+  "1": 3328,
+  "3": 3217,
+  "5": 3201,
+  "7": 3219
+ },
+ "arf_counts": {
+  "0": 6547,
+  "1": 6418
+ }
+}

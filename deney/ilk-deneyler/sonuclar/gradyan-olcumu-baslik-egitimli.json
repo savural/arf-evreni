@@ -1,0 +1,16 @@
+{
+  "rastgele gövde": {
+    "arf_head_train_acc": 0.5080562233924866,
+    "snr_arf": 0.0024820533581078053,
+    "snr_sayim": 0.49265727400779724,
+    "hizalanma_ortalama": 0.25485870242118835,
+    "hizalanma_parti": 0.07002131640911102
+  },
+  "sayıma eğitilmiş gövde": {
+    "arf_head_train_acc": 0.5229688286781311,
+    "snr_arf": 0.02150907926261425,
+    "snr_sayim": 0.027598680928349495,
+    "hizalanma_ortalama": -0.013333475217223167,
+    "hizalanma_parti": 0.007131613790988922
+  }
+}

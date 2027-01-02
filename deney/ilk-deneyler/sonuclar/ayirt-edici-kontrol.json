@@ -1,0 +1,43 @@
+{
+  "A_exact_determinant_from_braid": {
+    "exact_hit_rate": 0.0119,
+    "std": 0.0032,
+    "median_relative_error": 0.366,
+    "chance_1_over_n_distinct_dets": 0.0034965034965034965,
+    "n_distinct_determinants": 286
+  },
+  "B_residue_from_given_determinant": {
+    "det_scaled_scalar__det_mod8": {
+      "acc": 0.2638,
+      "std": 0.0103,
+      "baseline": 0.2567
+    },
+    "det_scaled_scalar__arf": {
+      "acc": 0.5129,
+      "std": 0.0135,
+      "baseline": 0.505
+    },
+    "log_det_scalar__det_mod8": {
+      "acc": 0.2719,
+      "std": 0.0189,
+      "baseline": 0.2567
+    },
+    "log_det_scalar__arf": {
+      "acc": 0.5104,
+      "std": 0.0125,
+      "baseline": 0.505
+    },
+    "det_10_binary_digits__det_mod8": {
+      "acc": 1.0,
+      "std": 0.0,
+      "baseline": 0.2567
+    },
+    "det_10_binary_digits__arf": {
+      "acc": 1.0,
+      "std": 0.0,
+      "baseline": 0.505
+    }
+  },
+  "setup": "same MLP (128,128,128), early stopping, 5 seeds, 90/10 stratified split, 12965 KnotInfo knots",
+  "conclusion": "Two breaks, not one. (1) The braid-word net never recovers the exact determinant (1.2% exact, 37% median relative error) though it knows its magnitude (R2=0.40). (2) Even handed the exact determinant as a magnitude, the net cannot take mod 8 (chance). Handed the same number as bits, mod 8 and Arf are both perfect. So the obstruction is representational: a magnitude-shaped code cannot be reduced mod 8, a bit-shaped one trivially can."
+}

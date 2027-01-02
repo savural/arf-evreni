@@ -1,0 +1,11 @@
+{
+  "seed": 2,
+  "direct_arf_acc": 0.49961449498843485,
+  "probe_r2": {
+    "sayim (kesisen cift)": 0.2520422339439392,
+    "log determinant": 0.05747288465499878
+  },
+  "probe_parity": 0.5104086353122591,
+  "probe_exact": 0.14649190439475712,
+  "note": "linear ridge probe on the frozen pooled representation of the model trained ONLY on Arf"
+}
