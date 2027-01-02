@@ -1,0 +1,22 @@
+# Canlı hizmetlerin yanında en son sırada çalışır. Ağ yok, kapı yok, yönetici yetkisi yok.
+name: arf-isci
+services:
+  isci:
+    build: { context: .., dockerfile: kurulum/Dockerfile }
+    command: [calis, --ad, A, --pay, "0.5", --en-cok-yuk, "4", --en-az-bellek-mb, "2048", --en-cok-isi, "80"]
+    volumes: ["veri:/is/veri"]
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    cpus: 1.0            # en çok bir çekirdek; --pay ile ortalama yarım çekirdek
+    cpu_shares: 2        # başka iş varsa ona yol verir
+    mem_limit: 768m      # aşarsa yalnız bu işçi kapanır
+    memswap_limit: 768m
+    oom_score_adj: 1000  # bellek biterse ilk kapanan bu olsun
+    pids_limit: 32
+    stop_grace_period: 30s
+    restart: on-failure:3
+    logging: { driver: json-file, options: { max-size: 1m, max-file: "2" } }
+volumes:
+  veri:

@@ -3,3 +3,4 @@ __pycache__/
 .pytest_cache/
 veri/uretilen/
 deney/iplik-gecisi/veri/
+.venv/
