@@ -1,0 +1,66 @@
+{
+ "dugum": {
+  "ad": "Düğüm",
+  "tekrar": [
+   "Arf'ın determinanttan ve çaprazlama sayımından hesabı yayımlanmış. Yeni formül diye sunulmaz.",
+   "19 çaprazlamaya kadar asal düğümlerin Arf sayımı hazır. Yeniden sayılmaz."
+  ],
+  "gelistir": [
+   "Etiketsiz, yalnız eşdeğerlik öğretilmiş bir ağın iç temsilinden Arf okunabiliyor mu?",
+   "Örgü üreticimizin sayım ortalaması yayımlanmış ortalama formülleriyle karşılaştırılsın."
+  ]
+ },
+ "ogrenme": {
+  "ad": "Öğrenme",
+  "tekrar": [
+   "Çarparak eşlik okuyan ağ yayımlanmış (Larue ve ark. 2026, QuasiNet 2023). Okuma katmanımız yeni diye sunulmaz, bu çalışmalar anılır.",
+   "Eşliğin gradyanla zor öğrenildiği kanıtlanmış. Genel zorluk yeniden kanıtlanmaz."
+  ],
+  "gelistir": [
+   "Arf ağını ±1 başlangıç ağırlıklarıyla eğitmek: eşlikte işe yaradığı gösterilmiş ucuz bir kol.",
+   "Az dolanmış düğümden çok dolanmışa sıralı eğitim: seyrek örnekle öğrenme sonucunun düğümdeki karşılığı."
+  ]
+ },
+ "egri": {
+  "ad": "Ham eğri",
+  "tekrar": [
+   "Koordinattan düğüm türü tanımak yapılmış: dönüştürücü ağla ortalama yüzde 99,4.",
+   "Koordinattan Arf'a giden kesin bir integral formülü var. Ağın hedefi formülü bulmak değil, öğrenip öğrenemediğini ölçmek."
+  ],
+  "gelistir": [
+   "Yüzde 95 hedefi, geometri ipuçları dengelenmiş bir sınavda ölçülsün. Aynı sınavda öteki yöntemler yazı turaya düşmüştü.",
+   "Önce ikinci Vassiliev değişmezini, sonra onun tek ya da çift oluşunu öğretmek."
+  ]
+ },
+ "kriptoloji": {
+  "ad": "Kriptoloji",
+  "tekrar": [
+   "Karesel formülü az soruyla bulan, en iyiye yakın algoritma yayımlanmış.",
+   "Ağla doğrusal olmama tahmini 4 ve 5 bitte yapılmış."
+  ],
+  "gelistir": [
+   "Tablonun tamamı yerine yalnız birkaç yanıt gören ağ: taramada bu kurulumu bulamadık.",
+   "Zorunlu taban: gürültüsüz 6 bitte 22 bilinmeyenli denklem çözümü. Ağın asıl şansı yanıtlar gürültülüyken olabilir."
+  ]
+ },
+ "kuantum": {
+  "ad": "Kuantum",
+  "tekrar": [
+   "Genliğin işaretini Arf'ın belirlediği en az iki kez yayımlanmış (2023, 2026). Bizim bulgumuz diye sunulmaz."
+  ],
+  "gelistir": [
+   "Bir ağ bu işareti yalnız çizgeden öğrenebilir mi? Taramada bunu soran çalışma bulamadık.",
+   "Etiketler iki determinantla kesin hesaplanır; 9 kubite kadar çizge aileleri hazır. Eğitim ve sınav aileye göre ayrılır."
+  ]
+ },
+ "dna": {
+  "ad": "DNA",
+  "tekrar": [
+   "Rastgele ve seçici iplik geçişinin düğüm türlerine etkisi benzetimle ölçülmüş. Sıfırdan benzetim yazmak gerekmez."
+  ],
+  "gelistir": [
+   "Yayımlanmış geçiş tablolarında düğüm adlarını Arf değerine çevirmek: yeni benzetim olmadan ilk sonuç. Arf ile DNA'yı birlikte ele alan çalışma bulamadık.",
+   "Arf ayna görüntülerini ayırmaz. Virüs DNA'sındaki bilinen yönlülük Arf'ta görünmez; soru buna göre kurulmalı."
+  ]
+ }
+}

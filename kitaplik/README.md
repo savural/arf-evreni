@@ -5,6 +5,8 @@ Arf evreninin içine aldığı bilgi. İki rafı var, çünkü ikisi farklı iş
 - **Bilgi rafı** (`notlar/`): Claude’un ve katılımcıların okuduğu kısa notlar. Sinir ağı bunları okumaz; araştırmayı yürütenin daha hızlı ve hatasız ilerlemesini sağlar.
 - **Veri rafı**: ağın eğitildiği, etiketi hesaplanmış düğümler. Ağı yalnız bu raf eğitir.
 
+Bilgi rafında ayrıca [yayinlar/](yayinlar/README.md) var: altı dünyanın her biri için daha önce yapılmış çalışmalar, tekrar etmeyeceklerimiz ve geliştirebileceklerimiz. Yeni bir deneyden önce oraya bakılır.
+
 `kaynaklar.json` her kaynağın rafını, lisansını ve durumunu tutar. `dogrula/dogrula.py` notlardaki sınanabilir iddiaları yeniden hesaplar.
 
 ## Yeni bilgi nasıl girer
