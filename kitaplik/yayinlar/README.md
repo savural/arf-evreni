@@ -28,7 +28,7 @@ python kitaplik/yayinlar/ara.py --doi 2605.28612       # bu yayın zaten var mı
 
 ## Taramanın sınırı
 
-Tarama 2 Ocak 2027'de OpenAlex, alphaXiv ve web aramasıyla yapıldı. Google Scholar taranmadı. "Bulamadık" sözü "yok" demek değildir. Bütün DOI'ler kayıtlı; Crossref'te bulunanlar arasında geri çekilmiş yayın çıkmadı, arXiv ve Zenodo kayıtlarında bu denetlenemedi.
+Tarama 2 Ocak 2027'de OpenAlex, alphaXiv ve web aramasıyla yapıldı. İki boşluk (Arf'ı düğümden öğrenen ağ, Arf ile DNA) OpenAlex'in tam metin aramasıyla bir kez daha tarandı. Google Scholar denendi, doğrulama ekranı çıktığı için taranamadı. "Bulamadık" sözü "yok" demek değildir. Bütün DOI'ler kayıtlı; Crossref'te bulunanlar arasında geri çekilmiş yayın çıkmadı, arXiv ve Zenodo kayıtlarında bu denetlenemedi.
 
 ## Yeni kayıt eklemek
 

@@ -56,10 +56,11 @@
  "dna": {
   "ad": "DNA",
   "tekrar": [
-   "Rastgele ve seçici iplik geçişinin düğüm türlerine etkisi benzetimle ölçülmüş. Sıfırdan benzetim yazmak gerekmez."
+   "Rastgele ve seçici iplik geçişinin düğüm türlerine etkisi benzetimle ölçülmüş. Sıfırdan benzetim yazmak gerekmez.",
+   "Arf, DNA çözülme yollarını elemekte kullanılmış (Stolz ve ark. 2017; Moore ve Vazquez). \"Arf ile DNA ilk kez\" denmez."
   ],
   "gelistir": [
-   "Yayımlanmış geçiş tablolarında düğüm adlarını Arf değerine çevirmek: yeni benzetim olmadan ilk sonuç. Arf ile DNA'yı birlikte ele alan çalışma bulamadık.",
+   "Yayımlanmış geçiş tablolarında düğüm adlarını Arf değerine çevirmek: yeni benzetim olmadan ilk sonuç. İplik geçişinin Arf'ı hangi sıklıkla değiştirdiğini ölçen çalışma bulamadık.",
    "Arf ayna görüntülerini ayırmaz. Virüs DNA'sındaki bilinen yönlülük Arf'ta görünmez; soru buna göre kurulmalı."
   ]
  }
